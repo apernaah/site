@@ -25,7 +25,7 @@ Next day was trip to bride's hometown, wedding is at a temple there the day afte
 
 And comes the reception, had to be very careful as this is an event hosted in daylight by groom's family. Groom's *brother* is a person whom people always observe the whole time. Was under constant observation, thanks to my inners, shirt, trousers and blazer always kept a male silouhette, the hair was still a giveaway which a lot of them thought I was copying some activists/celebrities and that it suits me. Phew...!
 
-Had planned for my appointment at a nearby clinic for testing hormone levels because it was monday and had to take my next estrogen shot, coincidentially my elder sis-in-law had booked a visiting appointment from the same clinic for my grandmother who lives in the ancestral house down the street. She called to ask babysit Ainu (Anirudh), their son born before my previous return trip from Kochi. Told her about going to clinic, she who already knows told me to ask them if they can do it for me from the house as well, luckily they did it for me. got my results, will add it here if possible.
+Had planned for my appointment at a nearby clinic for testing hormone levels because it was monday and had to take my next estrogen shot, coincidentially my elder sis-in-law had booked a visiting appointment from the same clinic for my grandmother who lives in the ancestral house down the street. She called to ask babysit Ainu (Anirudh), their son born before my previous return trip from Kochi. Told her about going to clinic, she who already knows told me to ask them if they can do it for me from the house as well, luckily they did it for me. got my results, will add it here:
 ![Levels](https://raw.githubusercontent.com/apernaah/site/refs/heads/main/public/Screenshot.png)
 
 Next few days went by in a routine going out with friends in the evening, babysitting ainu (made me really happy and felt how much I want to be a mother). During all these times my mom actively tried to keep this a secret, she understands it now but still doesn't want to accept. Thursday was my Brother's friend's wedding, so people at my brother's wedding were there too.
@@ -45,5 +45,5 @@ Of all the people I miss the most would be Ainu whom I couldn't see last time wh
 Miss you all.
 
 PS: I went for my laser hair removal consultation today, starting my first session onn January 5th. And this is how I look now:
-![Me](https://raw.githubusercontent.com/apernaah/site/refs/heads/main/public/current.jpg)
+<img src="https://raw.githubusercontent.com/apernaah/site/refs/heads/main/public/current.jpg" alt="" style="width: auto; max-width: 100%; height: auto; max-height: 600px; object-fit: contain; display: block; margin: 0 auto;">
 Note: Elder brother I keep mentioning is my aunt's son. The aunt whom I have never seen. He grew up at the ancestral house, grandmother raised him and always consider him as my brother.
