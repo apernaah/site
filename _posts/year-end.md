@@ -8,7 +8,7 @@ image: >-
 ---
 Merry Christmas everyone
 
-Before starting today's post, just wanted to take a moment to acknowledge the heartbreaking news of 22-year-old Ro Ritha Joy's death in Kozhikode on Dec 18. Didn't know her personally, still as a fellow transwoman from Kerala, the loss feels close to home. A Special Investigation Team is currently probing the case, holding space for her and our community today.
+Before starting today's post, just wanted to take a moment to acknowledge the heartbreaking news of 22-year-old Ro Ritha Joy's death in Kozhikode on Dec 18. Didn't know her personally, still as a fellow transwoman from Kerala, the loss feels close to home. A Special Investigation Team is currently probing the case, holding space for her and our community.
 Link here: [Ro Ritha Joy, The Hindu news](https://www.thehindu.com/news/national/kerala/sit-formed-to-probe-transwomans-death-in-kozhikode/article71848722.ece)
 
 If you've read my previous blogs, somethings might overlap in this one, its basically me venting out whatever happened so far after October 2026.
@@ -44,6 +44,6 @@ Of all the people I miss the most would be Ainu whom I couldn't see last time wh
 
 Miss you all.
 
-PS: I went for my laser hair removal consultation today, starting my first session onn January 5th. And this is how I look now:
+PS: I went for my laser hair removal consultation today, starting my first session onn January 5th. I may publish or two before year ending anyway. And this is how I look now:
 ![Me](https://raw.githubusercontent.com/apernaah/site/refs/heads/main/public/current.jpg)
 Note: Elder brother I keep mentioning is my aunt's son. The aunt whom I have never seen. He grew up at the ancestral house, grandmother raised him and always consider him as my brother.
