@@ -45,5 +45,5 @@ Of all the people I miss the most would be Ainu whom I couldn't see last time wh
 Miss you all.
 
 PS: I went for my laser hair removal consultation today, starting my first session onn January 5th. And this is how I look now:
-<img src="https://raw.githubusercontent.com/apernaah/site/refs/heads/main/public/current.jpg" alt="" style="width: auto; max-width: 100%; height: auto; max-height: 600px; object-fit: contain; display: block; margin: 0 auto;">
+![Me](https://raw.githubusercontent.com/apernaah/site/refs/heads/main/public/current.jpg)
 Note: Elder brother I keep mentioning is my aunt's son. The aunt whom I have never seen. He grew up at the ancestral house, grandmother raised him and always consider him as my brother.
